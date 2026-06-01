@@ -1,0 +1,6 @@
+{
+  "name": "ChronosBooth",
+  "description": "A magical photo booth that transports you through time using AI likeness.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
